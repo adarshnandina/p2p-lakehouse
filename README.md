@@ -9,13 +9,16 @@ A medallion data pipeline on **Databricks (Delta Lake + Unity Catalog)** that tu
 
 **Stack:** Databricks Free Edition · PySpark · Spark SQL · Delta Lake · Unity Catalog · AI/BI Dashboards · Databricks Jobs · pytest · Git
 
-> TODO: add a screenshot of the dashboard here: `![dashboard](docs/dashboard.png)`
-
 ---
 
 ## Key findings
 
-> TODO: paste the output of the "Headline findings" cell of the notebook here.
+- 251,734 purchase order items analysed; 97 events quarantined by DQ checks
+- 1.6% of items break at least one compliance rule (5.0% of PO value)
+- 1.4% were purchased after the fact (invoice before PO)
+- 10.5% needed rework (price or quantity change)
+- Median PO-to-payment time: 77.6 days
+- 9.8% of all events are executed by batch jobs
 
 ---
 
