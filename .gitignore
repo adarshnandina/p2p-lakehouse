@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# data files are not committed
+*.xes
+*.xes.gz
+*.parquet
+*.zip
+.pytest_cache/
+spark-warehouse/
+metastore_db/
+derby.log
