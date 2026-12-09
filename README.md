@@ -1,4 +1,4 @@
-# P2P Lakehouse: Process Mining on SAP Purchase-to-Pay Data in Databricks
+# P2P Lakehouse: Medallion Data Pipeline on SAP Purchase-to-Pay Data
 
 A medallion data pipeline on **Databricks (Delta Lake + Unity Catalog)** that turns a real **SAP purchase-to-pay event log** into a process-mining data model, data-quality report and compliance KPIs. These are the questions a process owner actually asks:
 
